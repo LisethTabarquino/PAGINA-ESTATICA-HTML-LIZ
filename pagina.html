@@ -1,0 +1,123 @@
+ <!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portafolio de Liz</title>
+  <link rel="stylesheet" href="syles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <img class="logo" src="logo instagram.jpg" alt="logo">
+      <h1>Liz Pinture</h1>
+      <nav>
+        <a href="#bio">Biografía</a>
+        <a href="#portfolio">Portafolio</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+    </header>
+
+    <section class="hero section" id="bio">
+      <div class="profile">
+        <img src="yo.jpg" alt="Foto personal (reemplaza con tu imagen)">
+        <div class="bio">
+          <h2>Saludos — Soy Liz </h2>
+          <p> Artista visual en formación, explorando la pintura, el arte digital y la creación web.</p>
+          <p><strong>Redes:</strong> 
+            <a href="https://instagram.com/liz.pinture" target="_blank" rel="noopener">Instagram</a> · 
+
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class=" hero section" id="">
+      <h2>Hobbies</h2>
+      <ul class="hobbies">
+        <li>Pintura</li><li>Programación</li><li>Collage</li><li>Escritura Creativa</li>
+      </ul>
+
+    <section class="hero section" id="portfolio">
+  <h2>Portafolio</h2>
+  <div class="gallery">
+    <figure class="artwork">
+      <img src="Captura de pantalla 2025-09-06 155735.png" alt="Título pintura 1">
+      <figcaption>
+        <h3>La danza de la muerte</h3>
+        <p>Tecnicas mixtas, 2025 .</p>
+      </figcaption>
+    </figure>
+
+    <figure class="artwork">
+      <img src="Captura de pantalla 2025-09-06 155749.png" alt="Título pintura 2">
+      <figcaption>
+        <h3>Masoquismo de arlequin </h3>
+        <p>Oleo sobre lienzo, 2023.</p>
+      </figcaption>
+    </figure>
+
+      <figure class="artwork">
+      <img src="Captura de pantalla 2025-09-06 155836.png" alt="Título pintura 3">
+      <figcaption>
+        <h3>La punta del soldado</h3>
+        <p>Breve descripción: Lienzo sobre oleo, 2018.</p>
+      </figcaption>
+    </figure>
+
+    <!-- agrega más figuras según necesites -->
+  </div>
+</section>
+
+      <h2 style="margin-top:1rem">Tareas priorizadas</h2>
+      <ol>
+        <li>Crear nuevos escritos</li>
+        <li>Organizar comisiones a la venta</li>
+        <li>Practicar ejercicios de JavaScript</li>
+      </ol>
+
+      <h2 style="margin-top:1rem">Horario semanal</h2>
+      <table aria-label="Horario semanal">
+        <thead><tr><th>Hora</th><th>Lunes</th><th>Martes</th><th>Miércoles</th><th>Jueves</th><th>Viernes</th></tr></thead>
+        <tbody>
+          <tr><td>9:00 - 11:00</td><td>Pintura</td><td>HTML/CSS</td><td>Proyectos</td><td>Clases</td><td>Descanso</td></tr>
+          <tr><td>11:30 - 13:00</td><td>Estudio</td><td>Práctica</td><td>Revisión</td><td>Trabajo</td><td>Lectura</td></tr>
+          <tr><td>14:00 - 16:00</td><td>Animación</td><td>Proyecto</td><td>Taller</td><td>Edición</td><td>Portfolio</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Contacto</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">Nombre</label>
+        <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+
+        <label for="reason">Motivo</label>
+        <select id="reason" name="reason" required>
+          <option value="">Selecciona</option>
+          <option value="colaboracion">Colaboración</option>
+          <option value="encargo">Encargo</option>
+          <option value="consulta">Consulta</option>
+        </select>
+
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="message" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+
+        <button type="submit">Enviar</button>
+        <div id="form-messages" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <p> — Sitio de HTML estático.</p>
+      <button id="toggle-theme" style="margin-top:0.6rem">Alternar tema</button>
+    </footer>
+  </div>
+
+  <script src="js.js"></script>
+</body>
+</html>
